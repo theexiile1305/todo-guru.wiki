@@ -1,7 +1,7 @@
 # ToDo Guru
 > For a more efficient day!
 
-![Storyboard](https://github.com/mobileappdevhm20/team-project-team_4/blob/master/docs/storyboard.png)
+![](https://github.com/mobileappdevhm20/team-project-team_4/blob/master/docs/storyboard_team4.png)
 
 [Checkout out our app prototype]()
 
