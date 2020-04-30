@@ -1,7 +1,7 @@
-## The following list points the uses cases out:
+## Use Cases:
 
 ## Basic features
-* A user can create task. A task consists of:
+* A user can create a task. A task consists of:
   * a name
   * an optional description
   * an optional due date
@@ -16,20 +16,20 @@
 ## Advanced features
 * A user can define goals for a certain time frame in order to feel a sense of achievement.
 * A user is also able to add priorities to existing tasks.
-* Categories can be set on tasks.
+* Categories can be set to tasks.
 * A user is able to copy a task.
 * User can set tasks on repeat.
 * A user can extend a task with subtasks.
 * A user is able to add an attachment to a task.
-* A user can look out for the most productive day.
+* A user can check which was their most productive day.
 * A user is able to set an alarm.
-* A user is able to a scheduler to a task. This means that a big project, like a thesis, can be distributed into small pieces of work to figure out how much time should be spent on it each day.
+* A user is able to add a scheduler to a task. This means that a big project, like a thesis, can be distributed into small pieces of work to figure out how much time should be spent on it each day.
 * A user can integrate the task into the given calendar.
 
 ## Sharing features
 * A user can share task with another user.
-* A user can observes another users task.
-* The app could be recommend to a friends.
+* A user can observe another users task.
+* The app could be recommended to a friends.
 
 ## Backup features
 * Task can be archived.
