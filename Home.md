@@ -1,7 +1,7 @@
 # ToDo Guru
 > For a more efficient day!
 
-![No pic found](https://i.ibb.co/94Xkvpx/image-2.png)
+![No pic found](https://i.ibb.co/Y84vyjq/Ska-rmavbild-2020-05-07-kl-17-50-45.png)
 
 ![](https://github.com/mobileappdevhm20/team-project-team_4/blob/master/docs/storyboard_team4.png)
 
