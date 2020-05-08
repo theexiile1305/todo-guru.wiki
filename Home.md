@@ -8,12 +8,12 @@
 
 ### Checkout the prototype
 * Figma
-  * [Overview](https://www.figma.com/file/sVb0NzAixak0bewdsOG49D/prototype?node-id=0%3A1)
+  * [Overview](https://www.figma.com/file/XoVCNBGzGf3GtRMCQAQIDV/prototype?node-id=0%3A1)
   * [Interactive showcase]()
   * [Logo in all sizes](https://www.figma.com/file/b4757CeNCCWYokauKX1AGd/logo?node-id=0%3A1)
 * Sketch
   * [Overview](https://www.sketch.com/s/b24594e7-bbed-4fd7-af92-4ea9c37969a1)
-  * [Interactive showcase]()
+  * [Interactive showcase](https://www.sketch.com/s/b24594e7-bbed-4fd7-af92-4ea9c37969a1/a/QqywbY/play)
   * [Logo in all sizes](https://www.sketch.com/s/9f484474-3050-4ef5-8826-f2371b605a4a)
 
 [Checkout out the uses cases too](https://github.com/mobileappdevhm20/team-project-team_4/wiki/Use-Cases)
