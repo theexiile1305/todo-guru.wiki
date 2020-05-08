@@ -5,10 +5,15 @@
 
 ![](https://github.com/mobileappdevhm20/team-project-team_4/blob/master/docs/storyboard_team4.png)
 
-[Checkout out our app prototype](https://www.figma.com/file/hEOzwIgdfawyQDDPR7246O/prototype)
 
-[Checkout out the interactive app prototype](https://www.sketch.com/s/b24594e7-bbed-4fd7-af92-4ea9c37969a1/a/QqywbY/play)
-
-[Checkout the logo for different screen sizes](https://www.figma.com/file/OPkUWUpNOnHAtcuuPtyXg7/logo?node-id=0%3A1)
+### Checkout the prototype
+* Figma
+  * [Overview](https://www.figma.com/file/sVb0NzAixak0bewdsOG49D/prototype?node-id=0%3A1)
+  * [Interactive showcase]()
+  * [Logo in all sizes](https://www.figma.com/file/b4757CeNCCWYokauKX1AGd/logo?node-id=0%3A1)
+* Sketch
+  * [Overview](https://www.sketch.com/s/b24594e7-bbed-4fd7-af92-4ea9c37969a1)
+  * [Interactive showcase]()
+  * [Logo in all sizes](https://www.sketch.com/s/9f484474-3050-4ef5-8826-f2371b605a4a)
 
 [Checkout out the uses cases too](https://github.com/mobileappdevhm20/team-project-team_4/wiki/Use-Cases)
