@@ -9,7 +9,7 @@
 ### Checkout the prototype
 * Figma
   * [Overview](https://www.figma.com/file/XoVCNBGzGf3GtRMCQAQIDV/prototype?node-id=0%3A1)
-  * [Interactive showcase]()
+  * [Interactive showcase](https://www.figma.com/proto/XoVCNBGzGf3GtRMCQAQIDV/prototype?node-id=0%3A1823&scaling=min-zoom)
   * [Logo in all sizes](https://www.figma.com/file/b4757CeNCCWYokauKX1AGd/logo?node-id=0%3A1)
 * Sketch
   * [Overview](https://www.sketch.com/s/b24594e7-bbed-4fd7-af92-4ea9c37969a1)
