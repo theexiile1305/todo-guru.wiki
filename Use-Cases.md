@@ -49,6 +49,6 @@
 * There are data transportation encryption used.
 * A asymmetric crypto-system is used, when the user want to share the data with another one.
 
-## Additional features, like licences, data privacy and 
+## Additional features, like licences, data privacy and bug reports
 * A user can contact the development team for feature requests or bug reports.
 * A user can access the Private Policy, licences and the Impressum of the app. 
