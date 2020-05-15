@@ -1,3 +1,4 @@
+Team Lead: Nicole Gertz
 Scrum Master: Michael Fuchs
 
 * Git Flow: new feature branch gets pulled from develop branch. Once Sprint 1 is finished and it is in a productive state, the develop branch gets merged on to the master branch ([Git-Flow-Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/))
