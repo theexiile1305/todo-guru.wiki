@@ -16,4 +16,6 @@
   * [Interactive showcase](https://www.sketch.com/s/b24594e7-bbed-4fd7-af92-4ea9c37969a1/a/QqywbY/play)
   * [Logo in all sizes](https://www.sketch.com/s/9f484474-3050-4ef5-8826-f2371b605a4a)
 
+Our code quality is great 😄 --> [sonarcloud.io](https://sonarcloud.io/organizations/mobileappdevhm20/projects)
+
 [Checkout out the uses cases too](https://github.com/mobileappdevhm20/team-project-team_4/wiki/Use-Cases)
