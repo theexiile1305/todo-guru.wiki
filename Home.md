@@ -17,7 +17,8 @@
   * [Logo in all sizes](https://www.sketch.com/s/9f484474-3050-4ef5-8826-f2371b605a4a)
 
 ### Bookmarks - CI
-* [travis-ci.com](https://travis-ci.com/github/mobileappdevhm20/team-project-team_4/branches)
+* [GitHub Actions](https://github.com/mobileappdevhm20/team-project-team_4/actions)
+* [renovatebot](https://app.renovatebot.com/dashboard#github/mobileappdevhm20/team-project-team_4)
 * [codecov.io](https://codecov.io/gh/mobileappdevhm20/team-project-team_4)
 * [sonarcloud.io](https://sonarcloud.io/organizations/mobileappdevhm20/projects)
 
