@@ -5,9 +5,6 @@
 
 ![](https://github.com/mobileappdevhm20/team-project-team_4/blob/master/docs/storyboard_team4.png)
 
-* Link to Google slide presentation for Sprint 2
-* https://docs.google.com/presentation/d/1onptqqwC0zfsclfpvAKzEf4_YOFf-ZvH7bKNGJNikvA/edit?usp=sharing
-
 ### Checkout the prototype
 * Figma
   * [Overview](https://www.figma.com/file/XoVCNBGzGf3GtRMCQAQIDV/prototype?node-id=0%3A1)
